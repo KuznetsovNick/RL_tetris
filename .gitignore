@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Тяжёлые артефакты обучения (~200 МБ)
+# Веса/чекпоинты моделей
+*.zip
+*.pt
+runs/**/ckpt/
+runs/**/best/
+runs/**/final.*
+
+# Логи TensorBoard
+runs/**/tb/
+events.out.tfevents.*
+

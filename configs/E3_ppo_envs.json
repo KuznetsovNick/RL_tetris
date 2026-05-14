@@ -1,0 +1,14 @@
+[
+  {
+    "label": "PPO n_envs=1",
+    "kind": "ppo",
+    "glob": "runs/E3_ppo_n1/seed_*",
+    "n_envs": 1
+  },
+  {
+    "label": "PPO n_envs=8",
+    "kind": "ppo",
+    "glob": "runs/E1_ppo/seed_*",
+    "n_envs": 8
+  }
+]

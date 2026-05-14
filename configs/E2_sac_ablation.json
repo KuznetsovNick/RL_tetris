@@ -1,0 +1,17 @@
+[
+  {
+    "label": "SAC ratio=0.98",
+    "kind": "sac",
+    "glob": "runs/E2_sac_r098/seed_*"
+  },
+  {
+    "label": "SAC ratio=0.5",
+    "kind": "sac",
+    "glob": "runs/E1_sac/seed_*"
+  },
+  {
+    "label": "SAC ratio=0.2",
+    "kind": "sac",
+    "glob": "runs/E2_sac_r02/seed_*"
+  }
+]
